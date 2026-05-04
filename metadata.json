@@ -1,0 +1,14 @@
+{
+  "name": "DHconnect",
+  "description": "A secure P2P encrypted communication platform featuring E2EE chat, real-time calls, and private file sharing using decentralized principles.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "P2P Communication",
+    "End-to-End Encryption",
+    "WebRTC Calling",
+    "Secure File Sharing"
+  ]
+}
